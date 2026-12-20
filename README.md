@@ -19,20 +19,17 @@ Your questions will be answered here!
 
 ### Who am I?
 
-1. Autistic person (Day of birth - present)
+1. autistic person (Day of birth - present)
 3. Sonic ROM Hacker (2014 - present)
-3. new demoscener (2023 - present)
+3. "demoscener" (2023 - present)
 7. music composer (2020 - present, currently only interested in using [tracker formats](https://en.wikipedia.org/wiki/Module_file) on [Mod Archive](https://modarchive.org/))
-4. animator (2014 - present, using Adobe Animate though currently not interested in finding work)
+4. animator (2014 - 2021, Adobe Animate)
 5. voice actor (2014 - present, ditto for finding work)
-
-Currently dual-booting;
-![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=plastic&logo=Linux%20Mint&logoColor=white) & ![Windows](https://img.shields.io/badge/Windows-0078D6?style=plastic&logo=windows&logoColor=white)
 
 ### What (programming) languages do I know?
 
 1. ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white)
-2. ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=plastic&logo=rust&logoColor=white) (no, not part of the "you should move everything to Rust" gang)
+2. ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=plastic&logo=rust&logoColor=white) (I honestly hate this language completely and think it's completely overrated.)
 3. Motorola 68000 assembly (Sonic ROM hacks)
 
 ### How am I?
