@@ -24,7 +24,7 @@ Your questions will be answered here!
 3. "demoscener" (2023 - present)
 7. music composer (2020 - present, currently only interested in using [tracker formats](https://en.wikipedia.org/wiki/Module_file) on [Mod Archive](https://modarchive.org/))
 4. animator (2014 - 2021, Adobe Animate)
-5. voice actor (2014 - present, ditto for finding work)
+5. voice actor (2014 - present)
 
 ### What (programming) languages do I know?
 
