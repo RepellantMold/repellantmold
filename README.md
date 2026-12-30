@@ -10,8 +10,8 @@ This is where you get to see.....things..
 * [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=plastic&logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCGq06MV-1hBF4gr3ZASP_GQ)
 * [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=plastic&logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCWOhWDgSp1knJkxIFDtBoBA)
 * [![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white)](https://steamcommunity.com/id/RepellantMold/)
-* [Mod Archive](https://modarchive.org/index.php?request=view_profile&query=93600)
-* [My personal website](https://repellantmold.neocities.org/)
+* [Mod Archive](https://modarchive.org/index.php?request=view_profile&query=93600) - Inactive
+* [My personal website](https://repellantmold.nekoweb.org/)
 
 ## The questions
 
